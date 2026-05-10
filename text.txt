@@ -1,1 +1,2 @@
 Starting my Linux and AWS journey from here
+To isme commit start kardi hai ab is file ko aise hi rakhenge faaltu bakwas karne ke liye aur baaki saari jo nayi files banayenge usme inshaAllah sirf AWS se related stuff rakhenge.
